@@ -13,3 +13,4 @@
 > * Duas novas funcionalidades no _Diagrama de Estados_
 > 1. Condicional
 > 2. Fork/Join
+> 3. Alterar a cor do _Estado_

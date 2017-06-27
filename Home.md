@@ -8,7 +8,7 @@ Aplicação disponível agora em dois idiomas
 1. English (US)
 2. Português (BR)
 
-* Melhoria no design do menu inicial;
+* Novo design do menu inicial;
 
 * Duas novas funcionalidades no _Diagrama de Estados_
 1. Condicional

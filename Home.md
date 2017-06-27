@@ -16,3 +16,4 @@
 > 3. Alterar a cor do _Estado_
 
 ![](http://i68.tinypic.com/4qo037.png)
+![](http://i68.tinypic.com/jv1x5i.png)

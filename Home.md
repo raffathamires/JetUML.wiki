@@ -4,6 +4,7 @@
 >
 > ## Melhorias realizadas:
 > * Internacionalização da aplicação;
+> 
 > Aplicação disponível agora em dois idiomas
 > 1. English (US)
 > 2. Português (BR)

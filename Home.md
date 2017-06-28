@@ -14,5 +14,7 @@
 > 1. Condicional
 > 2. Fork/Join
 > 3. Alterar a cor do _Estado_
+> 
+>[Referência para os novos itens no diagrama (condicional, fork/join)](http://www.revistabw.com.br/revistabw/uml-diagrama-de-estados/)
 
 ![](http://i68.tinypic.com/jv1x5i.png)

@@ -17,7 +17,7 @@
 > 
 >[Referência para os novos itens no diagrama (condicional, fork/join)](http://www.revistabw.com.br/revistabw/uml-diagrama-de-estados/)
 >
-> 
+> ![](http://i63.tinypic.com/xn6cma.png)
 > 
 > Diagrama gerado pelo programa **Astah**
 > ![](http://i65.tinypic.com/281evib.png)

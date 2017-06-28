@@ -11,7 +11,7 @@
 >
 > * Novo design do menu inicial;
 >
-> * Duas novas funcionalidades no _Diagrama de Estados_
+> * Três novas funcionalidades no _Diagrama de Estados_
 > 1. Condicional
 > 2. Fork/Join
 > 3. Alterar a cor do _Estado_
